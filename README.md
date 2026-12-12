@@ -22,5 +22,11 @@ A beginner-friendly number guessing game developed using C programming.
 3. Run:
 4.  `.\game.exe`
 
+## Sample Output
+Guess the number(1-100): 30
+Lower number please!
+Guess the number(1-100): 15
+congratulations! you guessed the number in 2 guesses
+
 ## Author
 Vani
